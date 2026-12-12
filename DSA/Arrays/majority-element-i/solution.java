@@ -1,17 +1,14 @@
 class Solution {
     public int majorityElement(int[] nums) {
-        int x = nums.length/2;
-        HashMap<Integer, Integer> h = new HashMap<>();
+        int can = nums[0];
+        int freq = 0;
 
-        for(int i=0; i<nums.length; i++){
-            int n = nums[i];
+        for(int num: nums){
+            if(freq == 0) can = num;
 
-            h.put(n,h.getOrDefault(n,0)+1);
+            if(can == num) freq ++;
+            else freq--;
         }
-
-        for(Map.Entry<Integer, Integer> e: h.entrySet()){
-            if(e.getValue() > x) return e.getKey();
-        }
-        return 0;
+        return can;
     }
 }
