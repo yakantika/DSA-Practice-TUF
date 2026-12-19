@@ -1,4 +1,4 @@
-# [Union of two sorted arrays](https://takeuforward.org/practice/dsa/union-of-two-sorted-arrays?source=planly&plan=missiontwentyfour&task=37442328&subject=array)
+# [Union of two sorted arrays](https://takeuforward.org/practice/dsa/union-of-two-sorted-arrays?source=planly&plan=missiontwentyfour&task=37442328&subject=array&solution=brute)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 

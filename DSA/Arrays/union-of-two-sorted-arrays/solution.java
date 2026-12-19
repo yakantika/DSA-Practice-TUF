@@ -11,6 +11,14 @@ class Solution {
             s.add(nums2[i]);
         }
 
-        return s.stream().mapToInt(Integer::intValue).toArray();
+        // return s.stream().mapToInt(Integer::intValue).toArray();
+
+        int[] union = new int[s.size()];
+        int ind = 0;
+        for(int num: s){
+            union[ind++] = num;
+        }
+
+        return union;
     }
 }
