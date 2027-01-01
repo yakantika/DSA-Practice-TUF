@@ -1,4 +1,4 @@
-# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=planly&plan=missiontwentyfour&task=37442330&subject=array&solution=optimal)
+# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 
